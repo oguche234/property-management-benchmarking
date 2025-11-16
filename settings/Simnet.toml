@@ -1,0 +1,5 @@
+[network]
+name = "simnet"
+
+[accounts.deployer]
+mnemonic = "taste describe olympic cram quit olympic measure finger powder pear embark nothing"
